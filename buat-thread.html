@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Buat thread diskusi baru dengan saran thread serupa dan pratinjau langsung di Selasar.">
+  <title>Buat Thread · Selasar</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Nunito:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/variables.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/base.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/components.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/pages.css?v=2026mono">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Lewati ke konten utama</a>
+  <div id="appNavbar"></div>
+
+  <main id="mainContent" class="container-xl page-shell">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+      <div>
+        <h1 id="composerHeading" class="mb-1">Buat Diskusi Baru</h1>
+        <p class="text-muted small mb-0">Tuliskan pertanyaan atau informasi kampus secara terstruktur agar mudah dicari ulang.</p>
+      </div>
+      <a href="index.html" class="btn-ghost">Kembali ke Beranda</a>
+    </div>
+
+    <div id="composerAuthGuard" class="composer-guard-banner mb-3 d-none"></div>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="ledger-panel panel-padded">
+          <form id="threadComposerForm" class="d-grid gap-3">
+            <div>
+              <label for="threadTitle" class="form-label fw-bold">Judul Diskusi</label>
+              <input type="text" id="threadTitle" class="form-control" required maxlength="140" placeholder="Misal: Cara menentukan normalisasi 3NF vs BCNF pada ERD Peminjaman Lab?">
+            </div>
+
+            <div class="row g-3">
+              <div class="col-md-7">
+                <label for="threadCategory" class="form-label fw-bold">Departemen / Kategori</label>
+                <select id="threadCategory" class="form-select" required></select>
+              </div>
+              <div class="col-md-5">
+                <label for="threadCourseCode" class="form-label fw-bold">Kode Matkul / Lab</label>
+                <input type="text" id="threadCourseCode" class="form-control" maxlength="14" placeholder="Misal: TI-204 atau ELKA-210">
+              </div>
+            </div>
+
+            <div>
+              <label for="threadTags" class="form-label fw-bold">Tag Topik (pisahkan dengan koma, maks 5)</label>
+              <input type="text" id="threadTags" class="form-control" placeholder="praktikum, ethol, stm32, basis-data">
+            </div>
+
+            <div>
+              <label for="threadBody" class="form-label fw-bold">Isi Diskusi</label>
+              <textarea id="threadBody" class="form-control" rows="8" required placeholder="Jelaskan konteks soal, apa yang sudah dicoba, atau detail informasi kampus. Mendukung **tebal** dan `kode inline`."></textarea>
+            </div>
+
+            <div>
+              <label for="threadAttachment" class="form-label fw-bold">Lampiran Gambar (Pratinjau Lokal, Opsional)</label>
+              <input type="file" id="threadAttachment" class="form-control" accept="image/*">
+              <div id="attachmentPreviewBox" class="mt-2"></div>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-end gap-2 pt-2">
+              <a href="index.html" class="btn-ghost">Batal</a>
+              <button type="submit" id="btnPublishThread" class="btn-accent">Publikasikan Thread</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-5 d-grid gap-3 align-content-start">
+        <div class="side-module">
+          <div class="side-module-head">
+            <h2 class="side-module-title">Saran Thread Serupa</h2>
+            <span class="badge-pink-soft">Anti-Duplikat</span>
+          </div>
+          <div id="similarThreadsRadar" class="side-module-body"></div>
+        </div>
+
+        <div class="side-module">
+          <div class="side-module-head">
+            <h2 class="side-module-title">Pratinjau Tampilan</h2>
+          </div>
+          <div id="composerPreview" class="side-module-body"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/store.js?v=2026mono"></script>
+  <script src="assets/js/ui.js?v=2026mono"></script>
+  <script src="assets/js/auth.js?v=2026mono"></script>
+  <script src="assets/js/thread.js?v=2026mono"></script>
+  <script>
+    (async function () {
+      await SelasarStore.init();
+      SelasarUI.initTheme();
+      SelasarUI.renderNavbar('create');
+      SelasarUI.renderFooter();
+      SelasarThread.initCreateThreadPage();
+    })();
+  </script>
+</body>
+</html>

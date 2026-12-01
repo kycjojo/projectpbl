@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cari diskusi berdasarkan kata kunci, departemen PENS, mata kuliah, tag, dan status jawaban di Selasar PENS.">
+  <title>Pencarian &amp; Jelajah · Selasar PENS</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Nunito:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/variables.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/base.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/components.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/pages.css?v=2026mono">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Lewati ke konten utama</a>
+  <div id="appNavbar"></div>
+
+  <main id="mainContent" class="container-xl page-shell">
+    <div class="mb-3">
+      <h1 class="mb-1">Pencarian &amp; Arsip Diskusi PENS</h1>
+      <p class="text-muted small mb-0">Temukan jawaban praktikum, pengumuman Online MIS/ETHOL, atau topik Proyek Akhir berdasarkan kata kunci dan tag.</p>
+    </div>
+
+    <div class="ledger-panel panel-padded mb-4">
+      <form id="searchFilterForm" class="row g-3 align-items-end">
+        <div class="col-lg-4 col-md-6">
+          <label for="searchKeyword" class="form-label fw-bold small">Kata Kunci / Kode Matkul</label>
+          <input type="search" id="searchKeyword" class="form-control" placeholder="Misal: Dijkstra, FRS, ETHOL, STM32...">
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <label for="searchCategory" class="form-label fw-bold small">Departemen / Kategori</label>
+          <select id="searchCategory" class="form-select"></select>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <label for="searchTag" class="form-label fw-bold small">Tag</label>
+          <input type="text" id="searchTag" class="form-control" placeholder="sql, kri-pens, kp">
+        </div>
+        <div class="col-lg-3 col-md-8 d-flex gap-2">
+          <div class="flex-grow-1">
+            <label for="searchStatus" class="form-label fw-bold small">Status</label>
+            <select id="searchStatus" class="form-select">
+              <option value="all">Semua Status</option>
+              <option value="terjawab">Terjawab</option>
+              <option value="belum-terjawab">Belum Terjawab</option>
+            </select>
+          </div>
+          <div class="flex-grow-1">
+            <label for="searchSort" class="form-label fw-bold small">Urutkan</label>
+            <select id="searchSort" class="form-select">
+              <option value="terbaru">Terbaru</option>
+              <option value="populer">Populer</option>
+              <option value="belum-terjawab">Belum Terjawab</option>
+            </select>
+          </div>
+        </div>
+      </form>
+
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 mt-3 border-top">
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <span class="small fw-semibold text-muted">Tag cepat:</span>
+          <div id="searchQuickTags" class="d-flex flex-wrap gap-1"></div>
+        </div>
+        <button type="button" id="btnClearSearch" class="btn-ghost btn-xs">Reset Filter</button>
+      </div>
+    </div>
+
+    <div class="ledger-panel">
+      <div class="ledger-toolbar">
+        <h2 class="h6 fw-bold mb-0">Hasil Pencarian</h2>
+        <span id="searchSummaryCount" class="small fw-bold text-muted tabular-num">0 diskusi ditemukan</span>
+      </div>
+      <div id="searchResultsList"></div>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/store.js?v=2026mono"></script>
+  <script src="assets/js/ui.js?v=2026mono"></script>
+  <script src="assets/js/auth.js?v=2026mono"></script>
+  <script src="assets/js/thread.js?v=2026mono"></script>
+  <script src="assets/js/search.js?v=2026mono"></script>
+  <script>
+    (async function () {
+      await SelasarStore.init();
+      SelasarUI.initTheme();
+      SelasarUI.renderNavbar('search');
+      SelasarUI.renderFooter();
+      SelasarSearch.initSearchPage();
+    })();
+  </script>
+</body>
+</html>

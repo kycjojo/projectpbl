@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selasar PENS — Forum diskusi online mahasiswa Politeknik Elektronika Negeri Surabaya lintas departemen DTIK, DTE, DTME, dan DTMK.">
+  <title>Selasar PENS · Forum Diskusi Mahasiswa PENS</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Nunito:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/variables.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/base.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/components.css?v=2026mono">
+  <link rel="stylesheet" href="assets/css/pages.css?v=2026mono">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Lewati ke konten utama</a>
+  <div id="appNavbar"></div>
+
+  <main id="mainContent" class="container-xl page-shell">
+    <!-- Compact 1-line dismissible campus announcement bar -->
+    <div id="pinnedCampusStrip" class="campus-banner-bar"></div>
+
+    <!-- Clean 2-zone workspace: Filter Kategori (left) + Daftar Diskusi (main) -->
+    <div class="home-workspace-simple">
+      <aside aria-label="Filter Kategori Diskusi">
+        <div class="side-module">
+          <div class="side-module-head">
+            <h2 class="side-module-title">
+              <svg class="doodle-accent-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10 12 5l10 5-10 5-10-5Z"/><path d="M6 12v5c3 2.2 9 2.2 12 0v-5"/><path d="M22 10v5"/></svg>
+              Filter Kategori
+            </h2>
+          </div>
+          <nav id="facultyDirectoryRail" class="dir-rail-list" aria-label="Pilih kategori diskusi"></nav>
+        </div>
+      </aside>
+
+      <section aria-label="Daftar Diskusi">
+        <div class="ledger-panel">
+          <div class="feed-head-bar">
+            <div>
+              <h1 id="feedHeading" class="feed-heading">Diskusi Akademik</h1>
+              <p id="feedSubheading" class="feed-subheading">Pilih topik, cari jawaban, atau mulai pertanyaan baru.</p>
+            </div>
+            <div class="sort-tabs" role="tablist" aria-label="Urutkan diskusi">
+              <button type="button" class="sort-tab is-active" data-sort-tab="terbaru" role="tab" aria-selected="true">Terbaru</button>
+              <button type="button" class="sort-tab" data-sort-tab="populer" role="tab" aria-selected="false">Populer</button>
+              <button type="button" class="sort-tab" data-sort-tab="belum-terjawab" role="tab" aria-selected="false">Belum Dijawab</button>
+            </div>
+          </div>
+
+          <div id="homeThreadList"></div>
+        </div>
+
+        <nav id="homePagination" aria-label="Navigasi halaman diskusi"></nav>
+      </section>
+    </div>
+  </main>
+
+  <!-- Mobile Floating Primary CTA (1 pink CTA per viewport) -->
+  <a href="buat-thread.html" class="mobile-fab-cta d-md-none" aria-label="Buat Thread Baru">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Buat Thread</span>
+  </a>
+
+  <div id="appFooter"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/store.js?v=2026mono"></script>
+  <script src="assets/js/ui.js?v=2026mono"></script>
+  <script src="assets/js/auth.js?v=2026mono"></script>
+  <script src="assets/js/thread.js?v=2026mono"></script>
+  <script>
+    (async function () {
+      await SelasarStore.init();
+      SelasarUI.initTheme();
+      SelasarUI.renderNavbar('home');
+      SelasarUI.renderFooter();
+      SelasarThread.initHomePage();
+    })();
+  </script>
+</body>
+</html>

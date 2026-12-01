@@ -1,0 +1,9 @@
+# Review screenshots & local config
+.impeccable/review/
+.impeccable/config.local.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

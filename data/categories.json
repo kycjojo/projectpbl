@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cat-info",
+    "kode": "INFO",
+    "nama": "Event & Info PENS",
+    "deskripsi": "Pengumuman resmi Online MIS, ETHOL, jadwal FRS, UKT, beasiswa, KM PENS, KRI, dan kegiatan kampus.",
+    "ikon": "megaphone",
+    "aktif": true,
+    "isCampusInfo": true
+  },
+  {
+    "id": "cat-dtik",
+    "kode": "DTIK",
+    "nama": "Teknik Informatika & Komputer",
+    "deskripsi": "D3/D4 Teknik Informatika, PJJ TI, D4 Teknik Komputer, dan D4 Sains Data Terapan (SDT).",
+    "ikon": "code",
+    "aktif": true
+  },
+  {
+    "id": "cat-dte",
+    "kode": "DTE",
+    "nama": "Teknik Elektro",
+    "deskripsi": "D3/D4 Teknik Elektronika, Teknik Telekomunikasi, Elektro Industri, Teknologi Rekayasa Internet (TRI), dan K3.",
+    "ikon": "chart",
+    "aktif": true
+  },
+  {
+    "id": "cat-dtme",
+    "kode": "DTME",
+    "nama": "Teknik Mekanika & Energi",
+    "deskripsi": "D4 Teknik Mekatronika, D4 Sistem Pembangkit Energi (SPE), dan D4 Teknologi Rekayasa Perancangan Manufaktur.",
+    "ikon": "sliders",
+    "aktif": true
+  },
+  {
+    "id": "cat-dtmk",
+    "kode": "DTMK",
+    "nama": "Teknologi Multimedia Kreatif",
+    "deskripsi": "D3 Teknologi Multimedia & Broadcasting (MMB), D4 Teknologi Game, Teknologi Rekayasa Multimedia, dan Bisnis Digital.",
+    "ikon": "layers",
+    "aktif": true
+  },
+  {
+    "id": "cat-pakp",
+    "kode": "PA-KP",
+    "nama": "KP, Proyek Akhir & Karier",
+    "deskripsi": "Kerja Praktik (KP), konversi Magang MBKM, bimbingan & sidang Proyek Akhir (PA) D3/D4, serta info karier PENS.",
+    "ikon": "award",
+    "aktif": true
+  }
+]

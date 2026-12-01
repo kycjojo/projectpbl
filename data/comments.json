@@ -1,0 +1,92 @@
+[
+  {
+    "id": "c-1",
+    "threadId": "t-2",
+    "parentId": null,
+    "penulisId": "u-1",
+    "isi": "Secara teori, Dijkstra memang tetap menghasilkan jawaban benar untuk graf berbobot seragam non-negatif, **tetapi di bagian A jauh lebih tepat memakai BFS**.\n\nAlasannya di kompleksitas waktu: BFS berjalan di `O(V + E)` karena cukup memakai antrean biasa (`queue`), sedangkan Dijkstra dengan binary heap berjalan di `O((V + E) log V)`. Di laporan praktikum Lab C-204, tunjukkan perbandingan keduanya—bagian A pakai BFS karena unweighted, bagian B baru naik ke Dijkstra karena bobot jaraknya bervariasi dan non-negatif.",
+    "waktu": "2026-11-29T10:05:00+07:00",
+    "upvote": 24,
+    "upvotedBy": ["u-2", "u-3", "u-admin"]
+  },
+  {
+    "id": "c-2",
+    "threadId": "t-2",
+    "parentId": "c-1",
+    "penulisId": "u-3",
+    "isi": "Penjelasannya super jelas! Berarti kalau ada satu jalur yang bobotnya bernilai negatif (misal penalti di soal bonus), Dijkstra sudah tidak valid dan harus pakai Bellman-Ford ya?",
+    "waktu": "2026-11-29T10:18:00+07:00",
+    "upvote": 9,
+    "upvotedBy": ["u-1"]
+  },
+  {
+    "id": "c-3",
+    "threadId": "t-2",
+    "parentId": "c-2",
+    "penulisId": "u-1",
+    "isi": "Betul sekali! Begitu ada bobot negatif, sifat greedy Dijkstra tidak lagi menjamin jarak minimum. Pakai **Bellman-Ford** di `O(V * E)` sekaligus bisa mendeteksi negative cycle.",
+    "waktu": "2026-11-29T10:25:00+07:00",
+    "upvote": 11,
+    "upvotedBy": ["u-2", "u-3"]
+  },
+  {
+    "id": "c-4",
+    "threadId": "t-3",
+    "parentId": null,
+    "penulisId": "u-3",
+    "isi": "Karena `nama_kalab -> kode_lab` bukan superkey di relasi awal, pelanggaran BCNF terjadi di situ. Cara paling bersih adalah memecahnya menjadi dua tabel:\n\n1. `Kalab_Ruang(id_kalab, kode_lab)` dengan primary key `id_kalab`.\n2. `Jadwal_Lab(id_kalab, hari, jam, nrp_ketua)` sehingga setiap determinan menjadi superkey.\n\nSertakan juga catatan di laporan bahwa dekomposisi BCNF pada kasus tertentu bisa mengorbankan dependency preservation.",
+    "waktu": "2026-11-28T20:10:00+07:00",
+    "upvote": 16,
+    "upvotedBy": ["u-1", "u-admin"]
+  },
+  {
+    "id": "c-5",
+    "threadId": "t-3",
+    "parentId": "c-4",
+    "penulisId": "u-1",
+    "isi": "Mantap, baru ngeh bagian `id_kalab` jadi determinan utama! Terima kasih sudah bantu pecah skemanya.",
+    "waktu": "2026-11-28T20:42:00+07:00",
+    "upvote": 5,
+    "upvotedBy": ["u-3"]
+  },
+  {
+    "id": "c-6",
+    "threadId": "t-5",
+    "parentId": null,
+    "penulisId": "u-2",
+    "isi": "Dari pengalaman KP & Magang di D4 PENS, **pengajuan surat pengantar KP di Online MIS wajib dilakukan sebelum mulai magang** agar tercatat di koordinator KP prodi.\n\nSiapkan 3 berkas: LoA / surat penerimaan instansi, deskripsi pekerjaan mingguan, dan daftar mata kuliah konversi (maksimal 20 SKS untuk skema MBKM). Nanti Kaprodi dan dosen pembimbing KP menandatangani berita acara penyetaraan sebelum masa input FRS ditutup.",
+    "waktu": "2026-11-28T07:50:00+07:00",
+    "upvote": 29,
+    "upvotedBy": ["u-5", "u-3", "u-1"]
+  },
+  {
+    "id": "c-7",
+    "threadId": "t-1",
+    "parentId": null,
+    "penulisId": "u-3",
+    "isi": "Izin bertanya Min, untuk mahasiswa yang sedang menunggu verifikasi keringanan UKT apakah pengisian FRS di Online MIS otomatis diperpanjang atau perlu lapor ke BAAK dulu?",
+    "waktu": "2026-11-29T08:45:00+07:00",
+    "upvote": 12,
+    "upvotedBy": ["u-4", "u-5"]
+  },
+  {
+    "id": "c-8",
+    "threadId": "t-1",
+    "parentId": "c-7",
+    "penulisId": "u-admin",
+    "isi": "Untuk pengajuan keringanan UKT yang masih diproses, silakan lampirkan bukti pengajuan ke bagian kemahasiswaan/BAAK Gedung D4 sebelum **5 Desember** agar akses FRS sementara dibuka ya.",
+    "waktu": "2026-11-29T09:10:00+07:00",
+    "upvote": 18,
+    "upvotedBy": ["u-3", "u-1"]
+  },
+  {
+    "id": "c-9",
+    "threadId": "t-6",
+    "parentId": null,
+    "penulisId": "u-1",
+    "isi": "Di Chrome DevTools tinggal Inspect elemen teksnya lalu klik kotak warna di panel Styles—Chrome langsung menampilkan rasio kontras dan garis batas AA & AAA. Untuk aksen pink di atas putih, usahakan gelapnya minimal `#D62868` supaya rasio tembus `5:1`.",
+    "waktu": "2026-11-27T15:02:00+07:00",
+    "upvote": 14,
+    "upvotedBy": ["u-4", "u-2"]
+  }
+]

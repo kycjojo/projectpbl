@@ -1,0 +1,35 @@
+[
+  {
+    "id": "r-1",
+    "targetType": "comment",
+    "targetId": "c-7",
+    "threadId": "t-1",
+    "pelaporId": "u-4",
+    "alasan": "Pertanyaan serupa sudah tercantum di pengumuman Online MIS PENS (contoh laporan untuk simulasi moderasi).",
+    "status": "pending",
+    "waktu": "2026-11-29T10:30:00+07:00",
+    "tindakan": ""
+  },
+  {
+    "id": "r-2",
+    "targetType": "thread",
+    "targetId": "t-4",
+    "threadId": "t-4",
+    "pelaporId": "u-5",
+    "alasan": "Perlu dicek apakah diskusi robotika KRI ini lebih cocok di DTE atau dipindah ke DTME (Mekatronika).",
+    "status": "pending",
+    "waktu": "2026-11-28T18:05:00+07:00",
+    "tindakan": ""
+  },
+  {
+    "id": "r-3",
+    "targetType": "comment",
+    "targetId": "c-5",
+    "threadId": "t-3",
+    "pelaporId": "u-3",
+    "alasan": "Salah klik tombol lapor, komentar sudah sesuai topik praktikum.",
+    "status": "selesai",
+    "waktu": "2026-11-28T21:15:00+07:00",
+    "tindakan": "Diabaikan — komentar valid"
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T15:13:00+07:00",
+  "title": "Design System: Selasar Campus Sketchbook",
+  "extensions": {
+    "colorMeta": {
+      "sketchbook-paper": {
+        "role": "neutral",
+        "displayName": "Sketchbook Paper",
+        "canonical": "#fdfbf4",
+        "tonalRamp": ["#17171f", "#2b2b39", "#575468", "#8d887a", "#b8b09e", "#cfc7b4", "#f7f3e7", "#fdfbf4"]
+      },
+      "archival-ink": {
+        "role": "primary",
+        "displayName": "Archival Ink",
+        "canonical": "#16161a",
+        "tonalRamp": ["#09090d", "#16161a", "#2b2b36", "#4b4956", "#747182", "#a8a4b3", "#dad6e0", "#f5f1e6"]
+      },
+      "highlighter-yellow": {
+        "role": "primary",
+        "displayName": "Highlighter Yellow",
+        "canonical": "#ffe14d",
+        "tonalRamp": ["#4c3f08", "#7a640e", "#ad8f14", "#d9b61c", "#ffe14d", "#ffea7a", "#fff3ad", "#fff7cc"]
+      },
+      "marker-blue": {
+        "role": "secondary",
+        "displayName": "Marker Blue",
+        "canonical": "#1e52d8",
+        "tonalRamp": ["#0a1d54", "#12348a", "#1847b8", "#1e52d8", "#4776eb", "#82a4f7", "#b8cdfc", "#dce8ff"]
+      },
+      "highlighter-pink": {
+        "role": "secondary",
+        "displayName": "Highlighter Pink",
+        "canonical": "#d62868",
+        "tonalRamp": ["#4a0a21", "#701134", "#8f1643", "#b51f56", "#d62868", "#ff5c93", "#ffa4c4", "#ffd9e7"]
+      },
+      "mint-ink": {
+        "role": "tertiary",
+        "displayName": "Mint Highlighter",
+        "canonical": "#0a5c3a",
+        "tonalRamp": ["#052b1b", "#0a5c3a", "#128556", "#22ad73", "#52cf99", "#8ee4be", "#c7f5df", "#e9fbf2"]
+      }
+    },
+    "typographyMeta": {
+      "headline": { "displayName": "Fredoka Display", "purpose": "Playful chunky headings with squiggly yellow highlighter underline." },
+      "title": { "displayName": "Fredoka Thread Title", "purpose": "Scannable discussion headings inside organic ink sheets." },
+      "body": { "displayName": "Nunito Body Prose", "purpose": "Readable academic answers constrained to 68ch-72ch." },
+      "hand": { "displayName": "Patrick Hand Margin Note", "purpose": "Handwritten timestamps, category subtitles, and sketchpad tips." },
+      "label": { "displayName": "JetBrains Mono Stamp", "purpose": "Course codes (IF-204), tags, and cloned-border inline code." }
+    },
+    "shadows": [
+      { "name": "shadow-ink-xs", "value": "2px 2px 0 #16161a", "purpose": "Active nav stickers, vote boxes, and tag hovers." },
+      { "name": "shadow-ink-sm", "value": "3px 3px 0 #16161a", "purpose": "Tactile buttons, tilted sketchpad notes, and demo accounts." },
+      { "name": "shadow-ink-md", "value": "4px 4px 0 #16161a", "purpose": "Main sketchbook panels, pinned sticky boards, and KPI strips." },
+      { "name": "shadow-ink-lg", "value": "6px 6px 0 #16161a", "purpose": "Modals and split authentication frames." }
+    ],
+    "motion": [
+      { "name": "ease-bounce", "value": "cubic-bezier(0.34, 1.56, 0.64, 1)", "purpose": "Playful upvote doodle wobble and brand emblem tilt." },
+      { "name": "ease-out", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Crisp physical button press-down transitions." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "576px" },
+      { "name": "lg", "value": "992px" },
+      { "name": "xl", "value": "1200px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Highlighter Pink Doodle CTA",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "Tactile hand-drawn pink primary CTA with yellow star sticker and physical offset-shadow press.",
+      "html": "<button class=\"ds-doodle-cta\" type=\"button\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg><span>Buat Thread</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"#FFE14D\" stroke=\"#16161A\" stroke-width=\"2\" stroke-linejoin=\"round\"><path d=\"M12 2.5 14.6 8.6 21 9.4 16.2 13.8 17.5 20.2 12 17 6.5 20.2 7.8 13.8 3 9.4 9.4 8.6 12 2.5Z\"/></svg></button>",
+      "css": ".ds-doodle-cta { display: inline-flex; align-items: center; gap: 7px; background: var(--pink-500, #d62868); color: #ffffff; border: 2px solid var(--ink, #16161a); border-radius: 14px 18px 12px 16px / 16px 12px 18px 14px; box-shadow: 3px 3px 0 var(--ink, #16161a); padding: 8px 16px; font-family: Fredoka, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: transform 150ms ease, box-shadow 150ms ease; } .ds-doodle-cta:hover { background: #b51f56; transform: translate(1.5px, 1.5px); box-shadow: 1.5px 1.5px 0 var(--ink, #16161a); } .ds-doodle-cta:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink, #16161a); }"
+    },
+    {
+      "name": "Marker Blue Brand Button",
+      "kind": "button",
+      "refersTo": "button-brand",
+      "description": "Marker-blue secondary button for moderation and profile actions.",
+      "html": "<button class=\"ds-doodle-blue\" type=\"button\">Tindak Laporan</button>",
+      "css": ".ds-doodle-blue { display: inline-flex; align-items: center; gap: 6px; background: var(--blue-500, #1e52d8); color: #ffffff; border: 2px solid var(--ink, #16161a); border-radius: 14px 18px 12px 16px / 16px 12px 18px 14px; box-shadow: 3px 3px 0 var(--ink, #16161a); padding: 8px 16px; font-family: Fredoka, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: transform 150ms ease, box-shadow 150ms ease; } .ds-doodle-blue:hover { background: #1847b8; transform: translate(1.5px, 1.5px); box-shadow: 1.5px 1.5px 0 var(--ink, #16161a); }"
+    },
+    {
+      "name": "Tilted Course & Status Stickers",
+      "kind": "chip",
+      "refersTo": "course-stamp",
+      "description": "Hand-cut tilted course-code, solved, and pinned highlighter stickers.",
+      "html": "<div class=\"ds-stickers\"><span class=\"ds-stamp-blue\">IF-204</span><span class=\"ds-stamp-mint\">Terjawab</span><span class=\"ds-stamp-pink\">Dipin</span></div>",
+      "css": ".ds-stickers { display: inline-flex; gap: 8px; align-items: center; } .ds-stamp-blue { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 600; padding: 3px 9px; border-radius: 18px 10px 16px 11px / 11px 16px 10px 18px; background: #dce8ff; color: #12348a; border: 1.8px solid #16161a; box-shadow: 1.5px 1.5px 0 #16161a; transform: rotate(-1deg); } .ds-stamp-mint { font-family: Fredoka, sans-serif; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 18px 10px 16px 11px; background: #c7f5df; color: #0a5c3a; border: 1.8px solid #16161a; transform: rotate(1deg); } .ds-stamp-pink { font-family: Fredoka, sans-serif; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 18px 10px 16px 11px; background: #ffd9e7; color: #8f1643; border: 1.8px solid #16161a; transform: rotate(-1.2deg); }"
+    },
+    {
+      "name": "Doodle Upvote Tally Box",
+      "kind": "custom",
+      "refersTo": "ledger-panel",
+      "description": "Inked vertical upvote control that pops into Highlighter Pink when active.",
+      "html": "<div class=\"ds-vote-wrap\"><button class=\"ds-vote\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\"><path d=\"m18 15-6-6-6 6\"/></svg><span>27</span></button><button class=\"ds-vote ds-voted\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\"><path d=\"m18 15-6-6-6 6\"/></svg><span>38</span></button></div>",
+      "css": ".ds-vote-wrap { display: inline-flex; gap: 10px; } .ds-vote { width: 50px; display: flex; flex-direction: column; align-items: center; padding: 7px 4px; border-radius: 12px 15px 11px 14px; background: #f7f3e7; border: 2px solid #16161a; box-shadow: 2px 2px 0 #16161a; color: #16161a; font-family: Fredoka, sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; } .ds-vote:hover { background: #fff7cc; transform: translate(1px, 1px); box-shadow: 1px 1px 0 #16161a; } .ds-voted { background: #ffd9e7; color: #8f1643; }"
+    },
+    {
+      "name": "Sketchbook Search Field",
+      "kind": "input",
+      "refersTo": "ledger-panel",
+      "description": "Organic-corner search input with archival ink stroke and tactile focus shadow.",
+      "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Cari matkul, topik, tag...\" />",
+      "css": ".ds-search { width: 260px; background: #f7f3e7; color: #16161a; border: 2px solid #16161a; border-radius: 14px 18px 13px 16px / 16px 13px 18px 14px; padding: 8px 14px; font-family: Nunito, sans-serif; font-size: 14px; font-weight: 600; } .ds-search:focus { outline: none; background: #ffffff; box-shadow: 2px 2px 0 #16161a; }"
+    },
+    {
+      "name": "Squiggly Highlighter Heading",
+      "kind": "custom",
+      "refersTo": "ledger-panel",
+      "description": "Primary Fredoka heading underlined with a hand-drawn SVG yellow highlighter wave.",
+      "html": "<h2 class=\"ds-squiggly-h1\">Diskusi Akademik &amp; Kampus</h2>",
+      "css": ".ds-squiggly-h1 { display: inline-block; margin: 0; font-family: Fredoka, sans-serif; font-size: 24px; font-weight: 700; color: #16161a; padding-bottom: 8px; background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 16 2, 28 11, 44 6 S 74 2, 92 7 S 110 3, 118 7' fill='none' stroke='%23FFE14D' stroke-width='6.5' stroke-linecap='round'/%3E%3C/svg%3E\"); background-repeat: no-repeat; background-position: left bottom; background-size: 100% 10px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Illustrated Lecture Sketchbook",
+    "overview": "Selasar is a Full Playful Doodle Art Web Design system modeled on an Indonesian student's desk notebook. Every surface sits on warm dot-grid paper (#fdfbf4), framed in bold archival black felt-tip ink (2px solid #16161a) with tactile hard offset shadows (4px 4px 0 #16161a) and organic asymmetric corner curves. Three vivid campus highlighters—Yellow (#ffe14d), Marker Blue (#1e52d8 / #dce8ff), and Highlighter Pink (#d62868 / #ffd9e7)—plus Mint (#c7f5df) bring energy, hierarchy, and instant status clarity without sacrificing academic reading comfort.",
+    "keyCharacteristics": [
+      "Warm dot-grid sketchbook ground (22px pitch) with crisp 2px archival black ink frames and tactile hard offset shadows.",
+      "Asymmetric hand-drawn organic corners (18px 22px 15px 20px / 20px 15px 22px 18px) and tilted sticker stamps.",
+      "Expressive 4-voice typography: Fredoka display headings, Patrick Hand margin notes, Nunito body prose, and JetBrains Mono course/code stamps.",
+      "Bespoke hand-drawn SVG doodles (curly arrow, coffee mug sticky note, lightbulb guide, squiggly yellow highlighter underline, pen-hatched bars)."
+    ],
+    "rules": [
+      {
+        "name": "The Ink-First Contrast Rule",
+        "body": "Every interactive surface, button, badge, and input carries a crisp 1.8px-2px solid archival ink boundary (#16161a light / #f4efe2 dark) and uses darkened ink pairings (#8f1643 on #ffd9e7, #0a5c3a on #c7f5df, #12348a on #dce8ff) to guarantee >=5:1 readability.",
+        "section": "colors"
+      },
+      {
+        "name": "The Highlighter Role Rule",
+        "body": "Yellow marks active selection and campus notices, Blue marks courses and structure, Pink marks primary creation and votes/alerts, and Mint marks verified Best Answers.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tactile Press Rule",
+        "body": "Every shadowed interactive control translates along the diagonal (+1.5px, +1.5px on hover; +3px, +3px on active) while shrinking its ink shadow by the exact same offset so it feels physically stamped onto paper.",
+        "section": "elevation"
+      },
+      {
+        "name": "The No-Nested-Card Rule",
+        "body": "Inside a bordered .ledger-panel or .side-module, separate sub-regions (such as Ringkasan Forum stats, Admin KPI cells, and the Best Answer band) using full-bleed highlighter fills and 1.5px-2px dashed ink rules—never nest bordered/shadowed cards inside another card.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do load custom CSS (variables.css, base.css, components.css, pages.css) after Bootstrap 5 so overrides require zero !important.",
+      "Do pair box-decoration-break: clone on inline code chips so multi-line formulas keep closed ink borders.",
+      "Do keep Best Answer as a full-bleed mint-highlighter band with a dashed horizontal rule rather than a nested bordered card.",
+      "Do escape every user-supplied text value through SelasarUI.escapeHtml."
+    ],
+    "donts": [
+      "Don't replace tactile offset ink shadows with soft blurred shadows or colored neon glows.",
+      "Don't mix generic Bootstrap #0d6efd styling or system emoji icons into the hand-drawn SVG icon language.",
+      "Don't add eyebrow kickers above headings or hard-coded synthetic metrics that contradict live localStorage data."
+    ]
+  }
+}

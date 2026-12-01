@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Selasar PENS — Design Tokens
+   Default: Classic Campus Sketchbook (Warm Paper + Yellow / Blue / Pink)
+   Alternate Toggle [data-theme='mono']: Mode Abu-Putih (Monochrome Sketchbook)
+   ========================================================================== */
+
+:root {
+  /* Paper & Archival Ink */
+  --bg: #fdfbf4;
+  --dot-color: #cfc7b4;
+  --surface: #ffffff;
+  --surface-subtle: #f7f3e7;
+  --surface-hover: #fffdf5;
+  --ink: #16161a;
+  --ink-soft: #8d887a;
+  --text: #16161a;
+  --text-muted: #4b4956;
+  --border: #16161a;
+  --border-dashed: #b8b09e;
+
+  /* Campus Highlighter Accents (WCAG AA calibrated) */
+  --yellow-400: #ffe14d;
+  --yellow-300: #ffea7a;
+  --yellow-100: #fff7cc;
+
+  --blue-600: #1847b8;
+  --blue-500: #1e52d8;
+  --blue-ink: #12348a;
+  --blue-100: #dce8ff;
+
+  --pink-600: #b51f56;
+  --pink-500: #d62868;
+  --pink-400: #ff5c93;
+  --pink-ink: #8f1643;
+  --pink-100: #ffd9e7;
+
+  /* Semantic Status Highlighters */
+  --success: #0a5c3a;
+  --success-soft: #c7f5df;
+  --warning: #8a4b00;
+  --warning-soft: #ffe8b3;
+  --danger: #b41e32;
+  --danger-soft: #ffd6dc;
+
+  /* Shell Tokens */
+  --shell-bg: #ffffff;
+  --shell-surface: #fff7cc;
+  --shell-text: #16161a;
+  --shell-muted: #4b4956;
+
+  /* Hand-Drawn Organic Radii */
+  --radius-doodle-panel: 18px 22px 15px 20px / 20px 15px 22px 18px;
+  --radius-doodle-btn: 14px 18px 12px 16px / 16px 12px 18px 14px;
+  --radius-doodle-input: 14px 18px 13px 16px / 16px 13px 18px 14px;
+  --radius-doodle-pill: 18px 10px 16px 11px / 11px 16px 10px 18px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+
+  /* Tactile Ink Offset Shadows */
+  --shadow-ink-xs: 2px 2px 0 var(--ink);
+  --shadow-ink-sm: 3px 3px 0 var(--ink);
+  --shadow-ink-md: 4px 4px 0 var(--ink);
+  --shadow-ink-lg: 6px 6px 0 var(--ink);
+
+  /* Typography */
+  --font-display: 'Fredoka', 'Nunito', system-ui, sans-serif;
+  --font-hand: 'Patrick Hand', 'Fredoka', cursive, sans-serif;
+  --font-sans: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+
+  /* Bootstrap 5 Overrides (loaded after Bootstrap, zero !important) */
+  --bs-primary: var(--blue-500);
+  --bs-primary-rgb: 30, 82, 216;
+  --bs-secondary: var(--text-muted);
+  --bs-success: var(--success);
+  --bs-danger: var(--danger);
+  --bs-warning: var(--warning);
+  --bs-body-bg: var(--bg);
+  --bs-body-color: var(--text);
+  --bs-body-font-family: var(--font-sans);
+  --bs-body-font-size: 0.96rem;
+  --bs-body-line-height: 1.62;
+  --bs-border-color: var(--ink);
+  --bs-border-radius: 14px;
+  --bs-link-color: var(--blue-600);
+  --bs-link-hover-color: var(--pink-500);
+  --bs-secondary-color: var(--text-muted);
+}
+
+/* Mode Abu-Putih (Pengganti Mode Malam) */
+[data-theme='mono'] {
+  --bg: #f1f2f4;
+  --dot-color: #cfd3da;
+  --surface: #ffffff;
+  --surface-subtle: #e9ebee;
+  --surface-hover: #f7f8fa;
+  --ink: #181a1f;
+  --ink-soft: #7b818d;
+  --text: #181a1f;
+  --text-muted: #525866;
+  --border: #181a1f;
+  --border-dashed: #b8bdc7;
+
+  --yellow-400: #e2e5ea;
+  --yellow-300: #d5d9e0;
+  --yellow-100: #eceef1;
+
+  --blue-600: #2b303a;
+  --blue-500: #464d59;
+  --blue-ink: #181a1f;
+  --blue-100: #eef0f3;
+
+  --pink-600: #2f343e;
+  --pink-500: #181a1f;
+  --pink-400: #6b7280;
+  --pink-ink: #181a1f;
+  --pink-100: #e4e7ec;
+
+  --success: #181a1f;
+  --success-soft: #e6e8ec;
+  --warning: #2b303a;
+  --warning-soft: #eceef1;
+  --danger: #9f1c2e;
+  --danger-soft: #f3e6e8;
+
+  --shell-bg: #ffffff;
+  --shell-surface: #e9ebee;
+  --shell-text: #181a1f;
+  --shell-muted: #525866;
+
+  --bs-primary: #181a1f;
+  --bs-primary-rgb: 24, 26, 31;
+  --bs-link-color: #181a1f;
+  --bs-link-hover-color: #525866;
+}

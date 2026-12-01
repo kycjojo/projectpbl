@@ -1,0 +1,80 @@
+[
+  {
+    "id": "u-1",
+    "nama": "Nadia Kusuma",
+    "email": "nadia.kusuma@it.student.pens.ac.id",
+    "password": "demo123",
+    "role": "user",
+    "jurusan": "D4 Teknik Informatika",
+    "fakultas": "DTIK",
+    "angkatan": "2023",
+    "bio": "Asisten lab Struktur Data & Basis Data Gedung D4 PENS. Senang berdiskusi soal algoritma, SQL, dan pengembangan web.",
+    "avatar": "",
+    "bookmarks": ["t-2", "t-5"]
+  },
+  {
+    "id": "u-2",
+    "nama": "Raka Pratama",
+    "email": "raka.pratama@elka.student.pens.ac.id",
+    "password": "demo123",
+    "role": "user",
+    "jurusan": "D4 Teknik Elektronika",
+    "fakultas": "DTE",
+    "angkatan": "2022",
+    "bio": "Aktif di komunitas robotika PENS (riset embedded STM32 & kendali PID) serta asisten praktikum mikrokontroler.",
+    "avatar": "",
+    "bookmarks": ["t-1", "t-3"]
+  },
+  {
+    "id": "u-3",
+    "nama": "Alya Putri Rahma",
+    "email": "alya.rahma@sdt.student.pens.ac.id",
+    "password": "demo123",
+    "role": "user",
+    "jurusan": "D4 Sains Data Terapan",
+    "fakultas": "DTIK",
+    "angkatan": "2024",
+    "bio": "Mahasiswa DTIK PENS peminat pengolahan data, machine learning terapan, dan visualisasi interaktif.",
+    "avatar": "",
+    "bookmarks": ["t-4"]
+  },
+  {
+    "id": "u-4",
+    "nama": "Dimas Nugroho",
+    "email": "dimas.nugroho@gt.student.pens.ac.id",
+    "password": "demo123",
+    "role": "user",
+    "jurusan": "D4 Teknologi Game",
+    "fakultas": "DTMK",
+    "angkatan": "2023",
+    "bio": "Fokus di UI/UX game, desain web interaktif, dan produksi aset kreatif di Gedung Pascasarjana & SAW PENS.",
+    "avatar": "",
+    "bookmarks": ["t-6"]
+  },
+  {
+    "id": "u-5",
+    "nama": "Fajar Mahendra",
+    "email": "fajar.mahendra@me.student.pens.ac.id",
+    "password": "demo123",
+    "role": "user",
+    "jurusan": "D4 Teknik Mekatronika",
+    "fakultas": "DTME",
+    "angkatan": "2022",
+    "bio": "Sedang menyusun Proyek Akhir otomasi berbasis ROS2 & PLC. Aktif berbagi catatan praktikum kendali.",
+    "avatar": "",
+    "bookmarks": ["t-5"]
+  },
+  {
+    "id": "u-admin",
+    "nama": "Bagas Wirawan",
+    "email": "admin@pens.ac.id",
+    "password": "admin123",
+    "role": "admin",
+    "jurusan": "Pengelola Forum Kemahasiswaan PENS",
+    "fakultas": "PENS",
+    "angkatan": "2021",
+    "bio": "Moderator resmi Selasar PENS. Menjaga ruang diskusi mahasiswa lintas departemen tetap tertib dan informatif.",
+    "avatar": "",
+    "bookmarks": ["t-1"]
+  }
+]

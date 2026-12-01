@@ -1,0 +1,1129 @@
+/* ==========================================================================
+   Selasar — Playful Doodle Art Components & Bootstrap 5 Overrides
+   ========================================================================== */
+
+/* ---------- 1. Sketchbook Command Bar Header ---------- */
+.selasar-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background-color: var(--shell-bg);
+  border-bottom: 2.5px solid var(--ink);
+  box-shadow: 0 4px 0 rgba(22, 22, 26, 0.08);
+}
+
+.selasar-navbar {
+  padding: 0;
+}
+
+.nav-shell-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-height: 64px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--shell-text);
+  flex-shrink: 0;
+}
+
+.brand-lockup:hover {
+  color: var(--shell-text);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--dur-base) var(--ease-bounce);
+}
+
+.brand-lockup:hover .brand-mark {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.brand-tag {
+  font-family: var(--font-hand);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+
+.nav-inline-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.36rem;
+  padding: 0.38rem 0.72rem;
+  border-radius: var(--radius-doodle-pill);
+  border: 1.8px solid transparent;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.nav-inline-link:hover {
+  background-color: var(--surface-subtle);
+  border-color: var(--ink);
+  color: var(--text);
+}
+
+.nav-inline-link.is-active {
+  background-color: var(--yellow-400);
+  color: #16161a;
+  border-color: var(--ink);
+  box-shadow: var(--shadow-ink-xs);
+  transform: rotate(-1deg);
+}
+
+.nav-pill-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background-color: var(--pink-500);
+  color: #ffffff;
+  border: 1.5px solid var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.nav-search-form {
+  position: relative;
+  flex: 1 1 210px;
+  max-width: 315px;
+  align-items: center;
+}
+
+.nav-search-icon {
+  position: absolute;
+  left: 0.85rem;
+  color: var(--text-muted);
+  pointer-events: none;
+  display: inline-flex;
+}
+
+.nav-search-input {
+  width: 100%;
+  background-color: var(--surface-subtle);
+  color: var(--text);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-doodle-input);
+  padding: 0.44rem 0.85rem 0.44rem 2.35rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.nav-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.nav-search-input:focus {
+  outline: none;
+  background-color: var(--surface);
+  box-shadow: var(--shadow-ink-xs);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-cta-arrow {
+  color: var(--ink);
+  flex-shrink: 0;
+  margin-right: -0.15rem;
+  transform: translateY(1px);
+}
+
+.cta-doodle-star {
+  flex-shrink: 0;
+  margin-left: 0.1rem;
+}
+
+.nav-user-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--blue-100);
+  color: var(--text);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-doodle-btn);
+  padding: 0.24rem 0.65rem 0.24rem 0.3rem;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-ink-xs);
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+
+.nav-user-trigger:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+/* ---------- 2. Tactile Hand-Drawn Buttons ---------- */
+.btn-brand,
+.btn-accent,
+.btn-ghost,
+.btn-danger-soft,
+.btn-nav-outline,
+.btn-nav-light,
+.btn-nav-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  border-radius: var(--radius-doodle-btn);
+  padding: 0.52rem 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+  transition: transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+
+.btn-brand:hover,
+.btn-accent:hover,
+.btn-ghost:hover,
+.btn-danger-soft:hover,
+.btn-nav-outline:hover,
+.btn-nav-light:hover,
+.btn-nav-icon:hover {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 1.5px 1.5px 0 var(--ink);
+}
+
+.btn-brand:active,
+.btn-accent:active,
+.btn-ghost:active,
+.btn-danger-soft:active,
+.btn-nav-outline:active,
+.btn-nav-light:active,
+.btn-nav-icon:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--ink);
+}
+
+.btn-brand {
+  background-color: var(--blue-500);
+  color: #ffffff;
+}
+.btn-brand:hover {
+  background-color: var(--blue-600);
+  color: #ffffff;
+}
+
+/* Highlighter Pink Primary CTA */
+.btn-accent {
+  background-color: var(--pink-500);
+  color: #ffffff;
+}
+.btn-accent:hover {
+  background-color: var(--pink-600);
+  color: #ffffff;
+}
+
+.btn-sm-nav {
+  padding: 0.44rem 0.88rem;
+  font-size: 0.86rem;
+}
+
+.btn-xs {
+  padding: 0.34rem 0.72rem;
+  font-size: 0.8rem;
+  box-shadow: var(--shadow-ink-xs);
+}
+
+.btn-ghost {
+  background-color: var(--surface);
+  color: var(--text);
+}
+.btn-ghost:hover {
+  background-color: var(--yellow-100);
+  color: var(--text);
+}
+
+.btn-danger-soft {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+}
+.btn-danger-soft:hover {
+  background-color: var(--danger);
+  color: #ffffff;
+}
+
+.btn-nav-outline {
+  background-color: var(--surface);
+  color: var(--text);
+  padding: 0.42rem 0.82rem;
+  font-size: 0.85rem;
+}
+.btn-nav-outline:hover {
+  background-color: var(--blue-100);
+  color: var(--text);
+}
+
+.btn-nav-light {
+  background-color: var(--yellow-400);
+  color: var(--ink);
+  padding: 0.42rem 0.88rem;
+  font-size: 0.85rem;
+}
+.btn-nav-light:hover {
+  background-color: var(--yellow-300);
+  color: var(--ink);
+}
+
+.btn-nav-icon {
+  padding: 0.44rem;
+  background-color: var(--surface-subtle);
+  color: var(--text);
+  border-radius: 12px 10px 13px 11px / 11px 13px 10px 12px;
+}
+.btn-nav-icon:hover {
+  background-color: var(--yellow-100);
+  color: var(--text);
+}
+
+/* ---------- 3. Organic Sketchbook Panels ---------- */
+.ledger-panel {
+  background-color: var(--surface);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-doodle-panel);
+  box-shadow: var(--shadow-ink-md);
+  overflow: hidden;
+}
+
+.panel-padded {
+  padding: 1.5rem;
+}
+
+.ledger-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.88rem 1.2rem;
+  border-bottom: 2px dashed var(--border-dashed);
+  background-color: var(--surface-subtle);
+}
+
+.side-module {
+  background-color: var(--surface);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-doodle-panel);
+  box-shadow: var(--shadow-ink-md);
+  overflow: hidden;
+}
+
+.side-module-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.72rem 1rem;
+  border-bottom: 2px solid var(--ink);
+  background-color: var(--yellow-100);
+}
+
+.side-module-head.is-blue-head {
+  background-color: var(--blue-100);
+}
+
+.side-module-head.is-pink-head {
+  background-color: var(--pink-100);
+}
+
+.side-module-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+}
+
+.side-module-body {
+  padding: 0.95rem 1rem;
+}
+
+/* ---------- 4. Thread Sketch Row ---------- */
+.thread-row {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 0.95rem;
+  padding: 1.1rem 1.2rem;
+  border-bottom: 2px dashed var(--border-dashed);
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+.thread-row:last-child {
+  border-bottom: 0;
+}
+
+.thread-row:hover {
+  background-color: var(--surface-hover);
+}
+
+.thread-row.is-compact {
+  padding: 0.95rem 1.2rem;
+  align-items: center;
+}
+
+.thread-row.is-compact .thread-row-title {
+  margin-bottom: 0.42rem;
+}
+
+/* Mobile Floating Primary CTA (strictly 1 pink CTA on mobile viewport) */
+.mobile-fab-cta {
+  position: fixed;
+  right: 1rem;
+  bottom: 1.15rem;
+  z-index: 1025;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: var(--pink-500);
+  color: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-doodle-btn);
+  box-shadow: var(--shadow-ink-md);
+  padding: 0.68rem 1.05rem;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+
+.mobile-fab-cta:hover {
+  background-color: var(--pink-600);
+  color: #ffffff;
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 2.5px 2.5px 0 var(--ink);
+}
+
+.thread-vote-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 0.1rem;
+}
+
+.vote-btn {
+  width: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.08rem;
+  padding: 0.42rem 0.25rem;
+  border-radius: 12px 15px 11px 14px / 14px 11px 15px 12px;
+  background-color: var(--surface-subtle);
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-ink-xs);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-bounce),
+    box-shadow var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+
+.vote-btn:hover {
+  background-color: var(--yellow-100);
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+/* Active Upvote: Highlighter Pink in default color mode, Charcoal Ink in Mode Abu-Putih */
+.vote-btn.is-voted {
+  background-color: var(--pink-100);
+  color: var(--pink-ink);
+  animation: doodleVoteWobble 280ms var(--ease-bounce);
+}
+
+[data-theme='mono'] .vote-btn.is-voted {
+  background-color: var(--ink);
+  color: #ffffff;
+}
+
+@keyframes doodleVoteWobble {
+  0% { transform: scale(0.92) rotate(0deg); }
+  45% { transform: scale(1.09) rotate(-4deg); }
+  75% { transform: scale(1.03) rotate(2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+.vote-btn-lg {
+  width: 58px;
+  padding: 0.58rem 0.3rem;
+  font-size: 0.98rem;
+}
+
+.thread-top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.36rem;
+}
+
+.cat-name-inline {
+  font-family: var(--font-hand);
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.thread-row-title {
+  margin: 0 0 0.3rem;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.thread-row-title a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.thread-row-title a:hover {
+  color: var(--blue-600);
+  text-decoration: underline wavy var(--pink-400);
+  text-underline-offset: 4px;
+}
+
+.thread-row-excerpt {
+  margin: 0 0 0.68rem;
+  font-size: 0.89rem;
+  color: var(--text-muted);
+  line-height: 1.54;
+  max-width: 72ch;
+}
+
+.thread-bottom-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+  font-size: 0.79rem;
+  color: var(--text-muted);
+}
+
+.thread-author-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.author-link {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+.author-link:hover {
+  color: var(--pink-ink);
+}
+
+.thread-tags-inline {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+}
+
+.thread-stats-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.stat-icon-btn,
+.rail-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px 11px 8px 10px;
+  border: 1.8px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.rail-icon-btn {
+  width: 46px;
+  height: 40px;
+  border-color: var(--ink);
+  background: var(--surface-subtle);
+  box-shadow: var(--shadow-ink-xs);
+}
+
+.stat-icon-btn:hover,
+.rail-icon-btn:hover {
+  color: var(--text);
+  border-color: var(--ink);
+  background-color: var(--yellow-100);
+}
+
+.stat-icon-btn.is-saved,
+.rail-icon-btn.is-saved {
+  color: var(--pink-ink);
+  background-color: var(--pink-100);
+  border-color: var(--ink);
+}
+
+/* ---------- 5. Hand-Cut Sticker Badges, Course Stamps & Tags ---------- */
+.course-code-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.16rem 0.52rem;
+  border-radius: var(--radius-doodle-pill);
+  background-color: var(--blue-100);
+  color: var(--blue-ink);
+  text-decoration: none;
+  border: 1.8px solid var(--ink);
+  box-shadow: 1.5px 1.5px 0 var(--ink);
+  transform: rotate(-1deg);
+  transition: transform var(--dur-fast) var(--ease-bounce);
+}
+
+.course-code-pill:hover {
+  transform: rotate(0deg) scale(1.04);
+  color: var(--blue-ink);
+}
+
+.course-code-pill.is-campus {
+  background-color: var(--yellow-400);
+  color: #16161a;
+}
+
+.badge-solved,
+.badge-pink-soft,
+.badge-navy-soft,
+.badge-navy-solid,
+.badge-locked {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.16rem 0.56rem;
+  border-radius: var(--radius-doodle-pill);
+  border: 1.8px solid var(--ink);
+  text-decoration: none;
+  line-height: 1.25;
+}
+
+.badge-solved {
+  background-color: var(--success-soft);
+  color: var(--success);
+  transform: rotate(1deg);
+}
+
+.badge-pink-soft {
+  background-color: var(--pink-100);
+  color: var(--pink-ink);
+  transform: rotate(-1.2deg);
+}
+
+.badge-navy-soft {
+  background-color: var(--blue-100);
+  color: var(--blue-ink);
+}
+
+.badge-navy-solid {
+  background-color: var(--blue-500);
+  color: #ffffff;
+}
+
+.badge-locked {
+  background-color: var(--warning-soft);
+  color: var(--warning);
+}
+
+.badge-pink-mini {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background-color: var(--pink-500);
+  color: #ffffff;
+  border: 1.5px solid var(--ink);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text);
+  background-color: var(--surface-subtle);
+  border: 1.6px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.1rem 0.46rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease-bounce);
+}
+
+.tag-chip:hover,
+.tag-chip.is-active {
+  background-color: var(--yellow-400);
+  color: #16161a;
+  box-shadow: 2px 2px 0 var(--ink);
+  transform: translate(-1px, -1px);
+}
+
+/* ---------- 6. Sort Tabs & Action Chips ---------- */
+.sort-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  background-color: var(--surface-subtle);
+  padding: 0.25rem;
+  border-radius: var(--radius-doodle-input);
+  border: 2px solid var(--ink);
+}
+
+.sort-tab {
+  border: 1.6px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 0.34rem 0.76rem;
+  border-radius: 10px 12px 9px 11px;
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.sort-tab:hover {
+  color: var(--text);
+}
+
+.sort-tab.is-active {
+  background-color: var(--yellow-400);
+  color: #16161a;
+  border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.action-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.26rem 0.64rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1.8px solid var(--ink);
+  border-radius: var(--radius-doodle-pill);
+  box-shadow: 1.5px 1.5px 0 var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.action-chip:hover {
+  background-color: var(--yellow-100);
+  color: var(--text);
+  transform: translate(1px, 1px);
+  box-shadow: 0.5px 0.5px 0 var(--ink);
+}
+
+.action-chip.is-voted {
+  background-color: var(--pink-100);
+  color: var(--pink-ink);
+}
+
+[data-theme='mono'] .action-chip.is-voted {
+  background-color: var(--ink);
+  color: #ffffff;
+}
+
+.action-chip.is-best-btn {
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+
+/* ---------- 7. Doodle Avatars ---------- */
+.avatar-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 52% 48% 54% 46% / 46% 54% 48% 52%;
+  background-color: var(--blue-500);
+  color: #ffffff;
+  border: 2px solid var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.avatar-badge.avatar-admin {
+  background-color: var(--pink-500);
+}
+
+[data-theme='mono'] .brand-mark svg,
+[data-theme='mono'] .cta-doodle-star {
+  filter: grayscale(1);
+}
+
+.avatar-xs {
+  width: 24px;
+  height: 24px;
+  font-size: 0.64rem;
+  border-width: 1.6px;
+}
+
+.avatar-sm {
+  width: 31px;
+  height: 31px;
+  font-size: 0.74rem;
+}
+
+.avatar-xl {
+  width: 78px;
+  height: 78px;
+  font-size: 1.5rem;
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+}
+
+/* ---------- 8. Form Controls, Dropdowns, Modals & Pagination ---------- */
+.form-control,
+.form-select {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-doodle-input);
+  padding: 0.56rem 0.88rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: box-shadow var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
+}
+
+.form-control::placeholder {
+  color: var(--text-muted);
+  opacity: 0.85;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--surface);
+  color: var(--text);
+  border-color: var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+}
+
+.selasar-dropdown {
+  background-color: var(--surface);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-doodle-panel);
+  box-shadow: var(--shadow-ink-md);
+  padding: 0.45rem;
+  min-width: 226px;
+}
+
+.dropdown-user-summary {
+  padding: 0.45rem 0.65rem;
+}
+
+.selasar-dropdown .dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  border-radius: 10px;
+  padding: 0.48rem 0.65rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.selasar-dropdown .dropdown-item:hover {
+  background-color: var(--yellow-100);
+}
+
+.selasar-modal {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-doodle-panel);
+  box-shadow: var(--shadow-ink-lg);
+}
+
+.selasar-modal .modal-header,
+.selasar-modal .modal-footer {
+  border-color: var(--border-dashed);
+  padding: 1rem 1.25rem;
+}
+
+.selasar-pagination {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 1.1rem 0 0.25rem;
+  margin: 0;
+}
+
+.page-btn {
+  min-width: 38px;
+  height: 38px;
+  border-radius: 11px 13px 10px 12px;
+  border: 2px solid var(--ink);
+  background-color: var(--surface);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: var(--shadow-ink-xs);
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.page-btn:hover {
+  background-color: var(--yellow-100);
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.page-btn.is-active {
+  background-color: var(--yellow-400);
+  color: #16161a;
+}
+
+/* ---------- 9. Hand-Ruled Tables (Admin) ---------- */
+.selasar-table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--text);
+  --bs-table-border-color: var(--border-dashed);
+  font-size: 0.9rem;
+}
+
+.selasar-table thead th {
+  background-color: var(--yellow-100);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.76rem 1rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.selasar-table tbody td {
+  padding: 0.9rem 1rem;
+  vertical-align: middle;
+  border-bottom: 1.5px dashed var(--border-dashed);
+}
+
+.selasar-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.selasar-table tbody tr:hover {
+  background-color: var(--surface-hover);
+}
+
+/* ---------- 10. Doodle Toast Notifications & Empty States ---------- */
+.toast-stack {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1090;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  max-width: 340px;
+}
+
+.selasar-toast {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: var(--yellow-400);
+  color: #16161a;
+  border: 2px solid #16161a;
+  border-radius: var(--radius-doodle-input);
+  padding: 0.72rem 0.95rem;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: 4px 4px 0 #16161a;
+  opacity: 0;
+  transform: translateY(10px) rotate(-1deg);
+  transition: opacity 200ms var(--ease-out), transform 220ms var(--ease-bounce);
+}
+
+.selasar-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0) rotate(-0.8deg);
+}
+
+.selasar-toast-danger {
+  background-color: var(--pink-100);
+  color: var(--pink-ink);
+}
+
+.selasar-toast-info {
+  background-color: var(--blue-100);
+  color: var(--blue-ink);
+}
+
+.empty-inline-state {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.4rem;
+  border: 2px dashed var(--ink);
+  border-radius: var(--radius-doodle-panel);
+  background-color: var(--surface-subtle);
+}
+
+.empty-icon-wrap {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px 12px 15px 11px;
+  background-color: var(--yellow-400);
+  color: #16161a;
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-ink-xs);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ---------- 11. Sketchbook Footer ---------- */
+.selasar-footer {
+  margin-top: 3rem;
+  background-color: var(--surface);
+  border-top: 2.5px solid var(--ink);
+  padding: 1.3rem 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.footer-note {
+  display: inline-block;
+  margin-left: 0.65rem;
+  padding-left: 0.65rem;
+  border-left: 1.5px dashed var(--border-dashed);
+}
+
+@media (max-width: 767.98px) {
+  .footer-note {
+    display: block;
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+    margin-top: 0.25rem;
+  }
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+}
+
+.footer-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: var(--pink-ink);
+  text-decoration: underline wavy var(--pink-400);
+}
